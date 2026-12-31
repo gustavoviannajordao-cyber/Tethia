@@ -1,0 +1,15 @@
+---
+categoria: personagens
+origem: autor
+ficha:
+  Nasceu em: '[[Wynnia]], 200 anos antes do [[Pacto Celestial]]'
+  Raça: '[[Humanos|Humano]]'
+  Casado com: '[[Schiëlla]]'
+  Filhas: '[[Dollores Schiëlla]] e [[Rebecca]]'
+  Situação: Vivo
+---
+Casselious é um humano que alcançou um poder absurdo e, com ele, a imortalidade. É casado com [[Schiëlla]], a deusa da magia, e continua vivo no ano 13 da [[Primeira Era]]. Apesar de seu poder e de seu casamento, não é um deus nem fez parte de um [[Panteão]].
+
+Nasceu em [[Wynnia]], 200 anos antes do [[Pacto Celestial]], entre os [[Humanos]] que descendem dos primeiros criados por Schiëlla.
+
+Com ela, teve duas filhas: [[Dollores Schiëlla|Dollores]], apelidada de Lolla, e [[Rebecca]]. Em homenagem a ele, a deusa deu o nome de [[Casselia]] à escola de magia que deixou para Wynnia.

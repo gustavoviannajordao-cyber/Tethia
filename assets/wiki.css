@@ -1,0 +1,15 @@
+/* Quadro de relações, mapa e ajustes que valem para qualquer tema. */
+.texto img { max-width: 100%; height: auto; }
+.grafo { overflow: auto; max-height: 75vh; border: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
+.grafo svg { display: block; max-width: none; height: auto; }
+.grafo line { stroke: currentColor; stroke-opacity: .2; }
+.grafo circle { fill: currentColor; }
+.grafo a { text-decoration: none; }
+.grafo text { fill: currentColor; font-size: 14px; text-anchor: middle; }
+.grafo.com-foco line { stroke-opacity: .05; }
+.grafo.com-foco line.on { stroke-opacity: .9; stroke-width: 2; }
+.grafo.com-foco a:not(.on) { opacity: .2; }
+.relacoes { columns: 260px; padding-left: 1.2em; }
+.relacoes > li { break-inside: avoid; margin-bottom: 1em; }
+.indice + h2, .grafo + h2 { margin-top: 2em; }
+.grafo { margin-block: 1em; }

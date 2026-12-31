@@ -1,0 +1,22 @@
+---
+categoria: personagens
+origem: autor
+---
+Os 10 Magos Santos são os [[Escolhidos]] de [[Schiëlla]] em [[Wynnia]], deixados em seu lugar após o [[Pacto Celestial]].
+
+O que torna um mago "Santo" é ser escolhido pela deusa e receber dela a magia [[Awakening]]. Por isso, o título não deve ser confundido com o dos [[Santos]], mortais canonizados após a morte. Nem todos os dez já despertaram esse poder.
+
+São eles que dirigem [[Casselia]], a escola de magia do país, que tem um deles, [[Sebastian Icepearl]], como diretor.
+
+Alguns deles morreram na [[Guerra Civil de Wynnia]].
+
+## Magos conhecidos, atuais e antigos
+
+- [[Sebastian Icepearl]], diretor de Casselia
+- [[Edward Alabaster]], líder da casa [[Alabaster]]
+- [[Vidal Jadespell]]
+- [[Nathaliya Moonlight]], antiga integrante
+- Alexander Blackblood, da casa [[Blackblood]], morto por Nathaliya
+- Dener Coldgrave, da casa [[Coldgrave]], morto como traidor
+- Melissa Coldgrave, filha de Dener, que assumiu o lugar dele
+- [[Kevyn Sunfyre]], da casa [[Sunfyre]], que assumiu o lugar dos Blackblood

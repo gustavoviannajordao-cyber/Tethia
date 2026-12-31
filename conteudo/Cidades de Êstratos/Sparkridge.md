@@ -1,0 +1,8 @@
+---
+categoria: cidades
+origem: autor
+ficha:
+  Região: '[[Ignosi]]'
+  Senhora da cidade: '[[Cassandra Hawkeye]]'
+---
+Sparkridge é uma pequena vila localizada nas planícies frias da região de [[Ignosi]], no reino das [[Terras de Êstratos]]. Governada por Lady [[Cassandra Hawkeye]], uma líder prática e respeitada por seu senso de justiça e administração eficiente, a vila é conhecida por sua tradição metalúrgica, baseada na forja comum a carvão e no trabalho manual refinado. As oficinas locais produzem ferramentas agrícolas, ferragens, pregos, ferraduras e armamentos simples, como pontas de lanças, espadas e escudos, todos de qualidade reconhecida na região. A economia gira principalmente em torno da metalurgia e da mineração de ferro e carvão nas colinas próximas, além de um comércio modesto com cidades vizinhas e, principalmente, com o [[Domínio dos Firewoods]] . As construções são rústicas, feitas de pedra e madeira escura, com telhados inclinados para suportar a neve durante os invernos longos. Sparkridge não possui muralhas, mas mantém uma guarda local equipada com armas produzidas na própria vila. O centro é formado por uma pequena praça com a casa da senhora local, uma taverna, a igreja e duas grandes oficinas comunais. É uma vila prática, voltada ao trabalho e à sobrevivência no clima frio da região, valorizada por sua mão de obra experiente e pelo senso de comunidade entre os moradores. 
