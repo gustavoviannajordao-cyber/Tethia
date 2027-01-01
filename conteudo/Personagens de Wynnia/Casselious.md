@@ -13,3 +13,5 @@ Casselious é um humano que alcançou um poder absurdo e, com ele, a imortalidad
 Nasceu em [[Wynnia]], 200 anos antes do [[Pacto Celestial]], entre os [[Humanos]] que descendem dos primeiros criados por Schiëlla.
 
 Com ela, teve duas filhas: [[Dollores Schiëlla|Dollores]], apelidada de Lolla, e [[Rebecca]]. Em homenagem a ele, a deusa deu o nome de [[Casselia]] à escola de magia que deixou para Wynnia.
+
+Hoje, seu paradeiro é perdido.

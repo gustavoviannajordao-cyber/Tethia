@@ -24,6 +24,8 @@ Seu nome foi apagado de propósito da história das [[Terras de Êstratos]], e p
 
 Quando os outros deuses Temidos foram forçados a subir, Hëllia ficou em [[Tëthia]], mas incorpórea. Ninguém entendeu direito como.
 
+Mesmo sem corpo, ela age e fala com seus servos através do plano imaterial e de algumas conexões de alma e mente.
+
 Para voltar a ter um corpo, seus servos realizaram em [[Wynnia]] o [[Ritual da volta de Hëllia]]. Ela agora está para nascer como filha de [[Vladmir Blackblood]] e [[Jade Moonlight]].
 
 ## Filhas e servos
