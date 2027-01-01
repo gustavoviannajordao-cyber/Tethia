@@ -22,4 +22,6 @@ Schiëlla é a deusa da magia. No [[Panteão Luminoso]], foi uma das figuras pri
 
 Com o [[Pacto Celestial]], deixou os [[10 Magos Santos]] como seus [[Escolhidos]]. A eles concede o [[Awakening]], sua [[Bênção Divina]].
 
+Entre as suas escolhas estão os [[Blackblood]], que haviam massacrado os [[Sunfyre]]. Não se sabe por que ela os escolheu, e se sabia do massacre é uma intriga até hoje.
+
 Deixou também [[Casselia]], a escola de magia, cujo nome homenageia o marido.
