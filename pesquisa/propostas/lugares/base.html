@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lugares de Tëthia</title>
+<meta name="claude:search" content="Protótipo de site de leitura para um mundo de RPG. Cada país aparece dividido por uma linha: acima, o deus que o governava; abaixo, quem ficou. Metade clara, metade vinho, letras grandes, sem menu de categorias. Também conhecido como wiki de lore ou códice.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&display=swap">
+<style>
+:root{--luz:#eaf0ee;--tinta:#14201f;--noite:#2b0b13;--voz:#f5e4e2;--linha:#e5402a;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:80px}
+body{margin:0;font:17px/1.65 Literata,Georgia,serif;background:var(--luz);color:var(--tinta);overflow-x:clip;padding-bottom:64px}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--linha);outline-offset:3px}
+h1:focus{outline:none}.dez small s a{text-decoration:underline line-through}
+h1,h2,.n{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.02;margin:0;text-wrap:balance;overflow-wrap:break-word}
+[hidden]{display:none!important}
+nav{position:fixed;z-index:5;inset:auto 0 0;display:grid;grid-template-columns:repeat(3,1fr);background:var(--tinta);color:var(--luz)}
+nav a{display:grid;place-items:center;min-height:56px;text-decoration:none;font-size:16px}
+nav a[aria-current]{background:var(--linha);color:#14090a}
+.abre{padding:clamp(28px,6vw,72px) clamp(18px,5vw,72px)}
+.abre h1{font-size:clamp(44px,9vw,112px)}.abre p{max-width:34em;margin:1em 0 0;font-size:clamp(17px,1.6vw,20px)}
+/* os lugares */
+.fila{display:grid;grid-template-columns:minmax(0,1fr)}
+.lugar{display:grid;grid-template-rows:auto auto}
+.antes,.depois{padding:28px clamp(18px,3vw,48px)}
+.antes{display:flex;flex-direction:column;justify-content:flex-end;gap:14px}
+.depois{background:var(--noite);color:var(--voz);border-top:7px solid var(--linha);padding-bottom:56px}
+.oc{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.onde{font:600 18px/1.4 Literata,serif}.onde a{display:inline-block;padding:9px 0}
+.antes .n{font-size:clamp(46px,7vw,92px)}.lugar .n a{text-decoration:none}.lugar .n a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.lugar p{margin:0 0 20px;max-width:32em}.lugar small,.eco{font:400 15px/1.45 Literata,serif;display:block}
+.quatro{display:grid;grid-template-columns:minmax(0,1fr) 84px minmax(0,1fr);grid-template-areas:"n n n" "o c l" "g g g" "s s s";gap:22px 6px;text-align:center;align-items:center;max-width:900px;margin:32px auto 36px}
+.quatro .n{font-size:clamp(25px,4.6vw,54px)}.quatro .o{text-align:left}.quatro .l{text-align:right}
+.meio{grid-area:c;font-size:15px;line-height:1.35;font-style:italic;margin:0!important}.quatro>.glosa{grid-area:g;text-align:left}.dez>.glosa{grid-column:1/-1;list-style:none}.quatro small a,.dez small a{display:inline-block;padding:9px 0}.dez small{line-height:1.3}.dez{grid-auto-flow:dense;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;list-style:none;margin:0;padding:0}
+.dez li{border-top:1px solid #f5e4e255;padding:12px 0;min-height:82px}.dez .n{font-size:22px}.dez small+.n{margin-top:4px}.dez s,.saiu{opacity:.75;text-decoration-thickness:2px}
+.atravessa .antes{justify-content:flex-start;padding-bottom:clamp(64px,9vw,120px)}.atravessa .depois{padding-top:0}
+.cruza{font-size:clamp(64px,17vw,150px)!important;line-height:1!important;height:1.12em;margin:-.6em 0 .25em!important;position:relative}
+.cruza a{background:linear-gradient(var(--tinta) 53%,var(--voz) 53%);background-clip:text;-webkit-background-clip:text;color:transparent;display:inline-block;padding-bottom:.12em}
+.oca a{background:none;color:transparent;-webkit-text-stroke:1.6px var(--linha)}
+.grande{font-size:clamp(46px,7vw,92px)!important}.medio{font-size:clamp(32px,4.4vw,56px)!important}
+.vago{min-height:120px;display:grid;place-items:center;font-style:italic}
+.preso .antes{padding-bottom:18px}.preso .depois{background:#0b0506;border-top-width:22px}
+/* leitura */
+.ler{min-height:calc(100vh - 64px);display:flex;flex-direction:column}.resto{flex:1}.cab{width:100%}.cab{padding:22px clamp(18px,6vw,96px) 26px}.cab h1{font-size:clamp(42px,8.4vw,108px)}
+.volta{display:inline-flex;align-items:center;min-height:44px;margin:0 0 14px}
+.quando{margin:12px 0 0;font-style:italic}
+.txt{padding:34px clamp(18px,6vw,96px) 60px;display:grid;grid-template-columns:minmax(0,38em);justify-content:start}
+.txt>*{margin:0 0 1.15em}.txt h2{font-size:32px;margin-top:1em}.txt ol,.txt ul{padding-left:1.3em}.txt li{margin-bottom:.6em}
+.tabela{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-top:1px solid}
+.curto .txt{font:400 clamp(24px,3.3vw,38px)/1.35 Gloock,serif;grid-template-columns:minmax(0,24em)}
+/* cada voz tem uma forma */
+.cronica .txt{font-size:clamp(18px,1.5vw,20px);line-height:1.75}.cronica .txt>p:first-child{font:400 clamp(25px,3vw,36px)/1.3 Gloock,serif}
+.trama .txt>p,.passos .txt>ol>li{border-left:3px solid var(--linha);padding:0 0 30px 26px;margin:0;position:relative}.passos .txt>ol{list-style:none;padding-left:10px}.trama .txt>p::before,.passos .txt>ol>li::before{content:"";position:absolute;left:-10px;top:.45em;width:17px;height:17px;border-radius:50%;background:var(--linha)}.trama .txt>.glosa{margin:0 0 30px}
+.txt .ultima{font:400 clamp(27px,4vw,50px)/1.18 Gloock,serif;margin:.7em 0 .3em}
+.ladosem{background:#bccac6;color:var(--tinta)}
+.ladoantes{background:var(--luz);color:var(--tinta)}.ladodepois,.ladoambos .resto{background:var(--noite);color:var(--voz)}
+.ladoambos .resto{border-top:7px solid var(--linha)}
+.fim{padding:0 clamp(18px,6vw,96px) 72px;max-width:1100px}.fim h2{font-size:28px;margin:0 0 14px}
+.lacos{list-style:none;padding:0;margin:0 0 34px;columns:16em;column-gap:40px}.lacos li{break-inside:avoid;padding:7px 0}.lacos a{display:inline-block;padding:3px 0}
+.falta{font-size:15px;font-style:italic}.fatos{margin:0 0 34px;font-size:16px}.fatos div{display:flex;gap:.5em;flex-wrap:wrap}.fatos dt::after{content:":"}.fatos dd{margin:0}
+.ditos{list-style:none;margin:0;padding:0;max-width:44em}.ditos li{padding:14px 0;border-top:1px solid}.ditos p{margin:0}.ditos mark{background:none;color:inherit;font-weight:700}.ditos a{display:inline-block;padding:8px 0}summary{min-height:44px;padding:10px 0;cursor:pointer}
+/* glosa */
+.glosa{border-top:3px solid var(--linha);border-bottom:1px solid var(--linha);padding:12px 0 6px;font:400 16px/1.5 Literata,serif!important;max-width:34em}
+.glosa p{margin:0 0 4px!important}.glosa b{font:400 22px Gloock,serif;display:block}
+.glosa button,.glosa a{font:inherit;color:inherit;background:none;border:0;min-height:44px;display:inline-flex;align-items:center;padding:0 22px 0 0;cursor:pointer;text-decoration:underline;text-underline-offset:.2em}
+a.aberta{background:var(--linha);color:#14090a;text-decoration:none;-webkit-text-stroke:0}
+.grave :focus-visible{outline-color:#14090a}.grave a.aberta{background:#14090a;color:var(--voz)}.grave .glosa{border-color:#14090a}.glosa ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}.glosa .onde{font-size:16px}
+/* contagem */
+.conta{display:grid;grid-template-columns:minmax(0,1fr)}.conta section{padding:26px clamp(18px,6vw,96px);display:grid;gap:8px}
+.conta .n{font-size:clamp(34px,6vw,72px)}.conta p{margin:0;max-width:36em}.salto{font-style:italic}
+.conta .grave{background:var(--linha);color:#14090a;padding-block:44px}.conta .d{background:var(--noite);color:var(--voz)}
+/* nomes */
+#busca{font:400 clamp(28px,5vw,54px) Gloock,serif;width:100%;border:0;border-bottom:5px solid var(--linha);background:none;color:inherit;padding:10px 0;border-radius:0}
+.lista{list-style:none;margin:0;padding:0 clamp(18px,5vw,72px) 60px;columns:20em;column-gap:48px}.lista li{break-inside:avoid;padding:10px 0;border-top:1px solid #14201f33}
+.letras{display:flex;flex-wrap:wrap;padding:0 clamp(18px,5vw,72px) 20px}.letras button{font:400 22px Gloock,serif;min-width:44px;min-height:44px;border:0;background:none;color:inherit;cursor:pointer}.lista li{scroll-margin-top:80px}#busca::placeholder{color:#4d5c5a;opacity:1}.lista a{font:400 24px/1.2 Gloock,serif;display:block;padding:6px 0;text-decoration:none}.lista span{font-size:15px;line-height:1.45;display:block}
+@media(min-width:760px){
+ nav{inset:0 0 auto;grid-template-columns:1fr auto auto auto;padding:0 clamp(18px,3vw,48px)}nav::before{content:"Tëthia";font:400 24px Gloock;align-self:center}nav a{padding:0 22px}body{padding:56px 0 0}
+ .fila{grid-template-rows:auto auto}.lugar{grid-row:span 2;grid-template-rows:subgrid}
+ .f2{grid-template-columns:3fr 2fr}.f3{grid-template-columns:repeat(3,minmax(0,1fr))}.f2b{grid-template-columns:2fr 3fr}
+ .antes{min-height:230px}.f3 .antes .n,.f3 .grande{font-size:clamp(38px,5.4vw,78px)!important}.f2 .cruza,.f2b .cruza{font-size:clamp(60px,10vw,140px)!important}.antes{justify-content:space-between}.f3 .medio{font-size:clamp(28px,3.4vw,48px)!important}
+ .lugar+.lugar .antes{border-left:1px solid #14201f33}.lugar+.lugar .depois{border-left:1px solid #f5e4e233}
+ .dez{grid-template-columns:repeat(5,minmax(0,1fr))}.f2 .dez{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .quatro{grid-template-columns:1fr minmax(60px,18%) 1fr;gap:14px 0;padding-block:8px}
+ .conta section{grid-template-columns:15em minmax(0,1fr);column-gap:40px;align-items:baseline}.conta .n{font-size:clamp(34px,3.4vw,50px)}}
+@media(min-width:1060px){.txt:not(.solo){grid-template-columns:minmax(0,38em) minmax(220px,20em);column-gap:56px;grid-auto-flow:row}.txt:not(.solo)>*{grid-column:1}.txt:not(.solo)>.glosa{grid-column:2;margin:0;align-self:start;height:0;border-bottom:0;overflow:visible}.txt>.ultima{grid-column:1/-1!important;max-width:22em}.curto .txt{grid-template-columns:minmax(0,24em)!important}}
+</style></head><body>
+<nav aria-label="Principal"><a href="#lugares">Lugares</a><a href="#contagem">Contagem</a><a href="#nomes">Nomes</a></nav>
+<main id="m">
+<div id="v-lugares">
+<header class="abre"><h1>Quase todos os deuses se foram. Cada lugar respondeu de um jeito.</h1><p>Acima da linha, quem governava. A linha é o [[Pacto Celestial]]. Abaixo dela, quem está lá agora, no ano 13 da [[Primeira Era]]. Para ler desde o começo, abra a [[Era Mitológica]].</p></header>
+<div class="fila"><article class="lugar"><div class="antes"><h2 class="onde">[[Terras de Êstratos]]</h2><p class="n">[[Êstratos]] e [[Zöh]]</p></div><div class="depois"><p>Êstratos não foi tão claro quanto ao sucessor. Deu uma relíquia a cada um dos quatro [[Protetores das Terras de Êstratos|protetores]], e eles discutem e até guerreiam pelo lugar. Richard se proclamou sucessor.</p>
+<div class="quatro"><div style="grid-area:n"><p class="n" style="margin:auto">[[Nicholas Wintersbane]]</p><small>[[Pagísia]], ao norte</small></div><div class="o" style="grid-area:o"><p class="n">[[Tayland Lee]]</p><small>[[Áuria]], a oeste</small></div><div class="l" style="grid-area:l"><p class="n" style="margin-left:auto">[[Richard Fatewill]]</p><small>[[Ignosi]], a leste</small></div><p class="meio">o lugar de Êstratos, em disputa</p><div style="grid-area:s"><p class="n" style="margin:auto">[[William Spring]]</p><small>[[Eósia]], ao sul</small></div></div>
+<p style="margin:0">Zöh escolheu com clareza: [[Rosemary Fatewill]].</p></div></article></div>
+<div class="fila f2"><article class="lugar"><div class="antes"><h2 class="onde">[[Wynnia]]</h2><p class="n">[[Schiëlla]]</p></div><div class="depois"><p>Deixou dez no lugar dela, os [[10 Magos Santos]].</p><ol class="dez"><li><p class="n">[[Sebastian Icepearl]]</p></li><li><p class="n">[[Edward Alabaster]]</p></li><li><p class="n">[[Vidal Jadespell]]</p></li><li><small><s>[[Alexander Blackblood]]</s> morto por Nathaliya</small><p class="n">[[Kevyn Sunfyre]]</p></li><li><small><s>[[Dener Coldgrave]]</s> morto como traidor</small><p class="n">[[Melissa Coldgrave]]</p></li><li><small><s>[[Nathaliya Moonlight]]</s> traiu o país</small><small>Sucessor ainda não contado</small></li><li><small>Ainda não contado</small></li><li><small>Ainda não contado</small></li><li><small>Ainda não contado</small></li><li><small>Ainda não contado</small></li></ol></div></article>
+<article class="lugar atravessa"><div class="antes"><h2 class="onde">[[Gapísia]]</h2></div><div class="depois"><p class="n cruza">[[Pathys]]</p><p>Não desejava guerrear e foi deixada de lado no pacto. Nunca saiu. Governa em pessoa até hoje.</p></div></article></div>
+<div class="fila f3"><article class="lugar"><div class="antes"><h2 class="onde">[[Alkahira]]</h2><p class="n medio saiu"><s>[[Elpízio]]</s></p><small>morto por Sekmeth e Dorika</small><p class="n grande">[[Sekmeth]]</p></div><div class="depois"><p class="n grande">[[Profeta Sekmeth|Sekmeth]]</p><p>A escolhida tem o mesmo nome da deusa. São pessoas diferentes.</p></div></article>
+<article class="lugar"><div class="antes"><h2 class="onde">[[Kyrarchia]]</h2><p class="n">[[Ágrios]]</p></div><div class="depois"><p class="n medio saiu"><s>O Escolhido</s></p><p class="n medio">[[Feyla Hëllia]]</p><p>Derrotou o Escolhido e tomou o lugar. Para o povo, a mais forte merece governar.</p></div></article>
+<article class="lugar"><div class="antes"><h2 class="onde">[[Paradai]]</h2><p class="n">[[Tëchnos]]</p></div><div class="depois"><p class="n medio">[[Jeremias]]</p><small>oficialmente</small><p class="n medio" style="margin-top:14px">[[Sophie Hëllia]]</p><small>controla o país junto com ele</small><p style="margin-top:20px">Antes deles, a Shogun [[Natsumi Oukanoiyama]] governou por muitos anos, mas quem mais reinava eram [[Satou Hideo]] e [[Takase Hideo]]. O texto não diz se isso começou antes do pacto.</p></div></article></div>
+<div class="fila f2b"><article class="lugar preso"><div class="antes"><h2 class="onde">[[Continente Negro]]</h2><p class="eco">A faixa é o selo de Makravios. Ele nunca foi quebrado.</p></div><div class="depois"><p class="n medio">[[Makravios]]</p><p>Preso, não pôde aceitar o pacto nem ser levado por ele.</p></div></article>
+<article class="lugar atravessa"><div class="antes"><h2 class="onde">[[Blestemyr]]</h2></div><div class="depois"><p class="n cruza oca">[[Hëllia]]</p><p>Ficou no mundo sem corpo. Agora está para nascer como filha de [[Vladmir Blackblood]] e [[Jade Moonlight]]. Nobres [[Vampiros|vampiros]] governam o país. Um torneio, a [[Disputa pela coroa de Blestemyr]], vai decidir o sucessor dela.</p></div></article></div>
+<div class="fila f3"><article class="lugar"><div class="antes"><h2 class="onde">[[Uranos]]</h2><p class="n medio">[[Thalorian]] e [[Elandra]]</p></div><div class="depois vago">Ainda não contado</div></article><article class="lugar"><div class="antes"><h2 class="onde">[[Campeverde]]</h2><p class="n">[[Fellos]]</p></div><div class="depois vago">Ainda não contado</div></article><article class="lugar"><div class="antes"><h2 class="onde">[[Montanhas Infinitas]]</h2><p class="n">[[Horphos]]</p></div><div class="depois vago">Ainda não contado</div></article></div>
+</div>
+<div id="v-contagem" hidden><header class="abre"><h1>Quanto falta para o pacto, quanto passou dele</h1></header><div class="conta">
+<section><p class="n">3.000 antes</p><p>Cerca de três milênios. Os [[Deuses]] descem a [[Tëthia]], criam as [[Raças]] e fundam as [[Nações]].</p></section>
+<section><p class="salto">Data incerta</p><p>Surgem os [[Panteão|panteões]] e começam as guerras entre os deuses.</p></section>
+<section><p class="n">200 antes</p><p>Nasce [[Casselious]], em [[Wynnia]].</p></section>
+<section><p class="n">90 antes</p><p>[[Hëllia]] trai [[Êstratos]] e [[Zöh]] e cria [[Blestemyr]] em segredo.</p></section>
+<section><p class="n">30 antes</p><p>Nasce [[Richard Fatewill]].</p></section>
+<section><p class="n">10 antes</p><p>[[Elpízio]] é morto por [[Sekmeth]] e [[Dorika]]. Logo depois, Êstratos mata Dorika.</p></section>
+<section><p class="salto">Perto do fim</p><p>Em Wynnia, os [[Blackblood]] massacram os [[Sunfyre]] e tomam seu lugar.</p></section>
+<section class="grave"><p class="n">O pacto</p><p>Êstratos derrota [[Makravios]] na [[Floresta do Fim]] e o sela no [[Continente Negro]]. O [[Pacto Celestial]] é firmado. Acaba a [[Era Mitológica]] e começa a [[Primeira Era]].</p></section>
+<section class="d"><p class="salto">Logo depois</p><p>Os [[Escolhidos]] assumem o lugar dos deuses.</p></section>
+<section class="d"><p class="n">13 depois, hoje</p><p>Em Wynnia, [[Vladmir Blackblood]] e [[Jade Moonlight]] concluem o [[Ritual da volta de Hëllia]]. [[Nathaliya Moonlight]], ressuscitada por Hëllia, luta contra os [[10 Magos Santos]], derrota [[Dollores Schiëlla]] e a leva consigo. Os quatro [[Protetores das Terras de Êstratos]] disputam a sucessão. Em Blestemyr, a [[Disputa pela coroa de Blestemyr]] está para começar.</p></section></div></div>
+<div id="v-nomes" hidden><header class="abre"><label for="busca">Quem ou o que você procura?</label><input id="busca" type="search" autocomplete="off" placeholder="Um nome"></header><p id="nada" class="abre" hidden>Nenhum nome encontrado.</p><div class="letras" id="letras"></div><ul class="lista" id="lista"></ul></div>
+<article id="v-ler" class="ler" hidden></article>
+</main>
+<script>const T=/*DADOS*/;
+{const $=s=>document.querySelector(s),esc=t=>t.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),nz=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const vistas=['lugares','contagem','nomes'],rol=[];let cur=null;history.scrollRestoration='manual';
+const nomes=Object.entries(T).sort((a,b)=>a[1].n.localeCompare(b[1].n,'pt'));
+$('#lista').innerHTML=nomes.map(([k,t])=>`<li data-l="${nz(t.n)[0]}" data-k="${nz([t.n,t.a,t.g,t.k].join(' '))}"><a href="#${k}">${esc(t.n)}</a><span>${esc(t.g)}</span></li>`).join('');
+$('#letras').innerHTML=[...new Set(nomes.map(([,t])=>nz(t.n)[0]))].map(l=>`<button type="button" data-letra="${l}" aria-label="Ir para a letra ${l}">${l.toUpperCase()}</button>`).join('');
+const busca=$('#busca');
+busca.addEventListener('input',()=>{const q=nz(busca.value.trim());let n=0;for(const l of $('#lista').children){l.hidden=!l.dataset.k.includes(q);n+=!l.hidden}$('#nada').hidden=n>0;$('#letras').hidden=!!q});
+busca.addEventListener('keydown',e=>{if(e.key==='Enter'&&busca.value.trim()){const vis=[...$('#lista').children].filter(l=>!l.hidden),q=nz(busca.value.trim());const a=(vis.find(l=>nz(l.querySelector('a').textContent).startsWith(q))||vis[0])?.querySelector('a');if(a)location.hash=a.hash}});
+const lig=k=>`<a href="#${k}">${esc(T[k].n)}</a>`;
+const dito=([k,f])=>`<li>${lig(k)}<p>${esc(f).replace('\u0001','<mark>').replace('\u0002','</mark>')}</p></li>`;
+function pagina(k,t,st){const d=t.b.filter(x=>x[1]),m=t.b.filter(x=>!x[1]);
+ return `<header class="cab">${st.i?`<a class="volta" href="#${st.de}" data-volta>Voltar a ${esc(T[st.de]?.n||{contagem:'Contagem',nomes:'Nomes'}[st.de]||'Lugares')}</a>`:'<a class="volta" href="#lugares">Ver os lugares</a>'}<h1 tabindex="-1">${esc(t.n)}</h1>${t.q?`<p class="quando">${t.q}</p>`:''}</header><div class="resto"><div class="txt">${t.h}</div><footer class="fim">
+${t.f.length?`<dl class="fatos">${t.f.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`:''}
+${t.o?'<p class="falta">Reunido a partir de outros textos. O texto próprio ainda não foi escrito.</p>':''}
+${t.r.length?`<h2>Laços</h2><ul class="lacos">${t.r.map(([a,w,b])=>a===k?`<li>${esc(w)} ${lig(b)}</li>`:`<li>${lig(a)} ${/^(criou|matou)$/.test(w)?w:'é '+esc(w)} ${esc(t.n)}</li>`).join('')}</ul>`:''}
+${d.length?`<h2>O que os outros textos dizem</h2><ul class="ditos">${d.slice(0,4).map(dito).join('')}</ul>${d.length>4?`<details><summary>Mais ${d.length-4}</summary><ul class="ditos">${d.slice(4).map(dito).join('')}</ul></details>`:''}`:''}
+${m.length?`<p>Citado também em ${m.map(x=>lig(x[0])).join(', ')}.</p>`:''}</footer></div>`}
+function mostra(){const h=location.hash.slice(1)||'lugares',t=T[h],v=t?'ler':vistas.includes(h)?h:'lugares';
+ let st=history.state;const nova=!st||st.i===undefined;if(nova){st={i:cur?cur.i+1:0,de:cur?cur.h:''};history.replaceState(st,'');rol[st.i]=0}
+ cur={i:st.i,h};
+ for(const x of [...vistas,'ler'])$('#v-'+x).hidden=x!==v;
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(t){$('#v-ler').className='ler lado'+t.l+' '+t.v;$('#v-ler').innerHTML=pagina(h,t,st);if(nova&&st.i)$('#v-ler h1').focus({preventScroll:true})}
+ document.title=(t?t.n+', ':'')+'Lugares de Tëthia';scrollTo(0,rol[st.i]||0)}
+addEventListener('scroll',()=>{if(cur&&(location.hash.slice(1)||'lugares')===cur.h)rol[cur.i]=scrollY},{passive:true});
+addEventListener('hashchange',mostra);
+const fecha=(g,foco)=>{g._a.classList.remove('aberta');g._a.setAttribute('aria-expanded','false');if(foco)g._a.focus();g.remove()};
+addEventListener('keydown',e=>{const g=e.key==='Escape'&&document.querySelector('.glosa');if(g)fecha(g,true)});
+document.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;const f=e.target.closest('[data-fecha]');if(f)return fecha(f.closest('.glosa'),true);
+ const l=e.target.closest('[data-letra]');if(l)return $(`#lista [data-l="${l.dataset.letra}"]`).scrollIntoView();
+ const a=e.target.closest('a[href^="#"]');if(!a)return;if(a.matches('[data-volta]')){e.preventDefault();return history.back()}
+ if(a.matches('.volta')||a.closest('nav,.glosa,.lista,.ditos'))return;const k=a.hash.slice(1),t=T[k];if(!t)return;e.preventDefault();
+ const aberta=a.classList.contains('aberta');document.querySelectorAll('.glosa').forEach(g=>fecha(g));if(aberta)return;
+ const g=document.createElement('aside');g.className='glosa';g._a=a;g.setAttribute('role','note');
+ g.innerHTML=`<b>${esc(t.n)}</b><p>${esc(t.g)}</p>${t.c.length?`<p>${t.c.length} cidades e feudos:</p><ul>${t.c.map(x=>`<li>${lig(x)}</li>`).join('')}</ul>`:''}<a href="#${k}">Abrir o texto</a><button type="button" data-fecha>Fechar</button>`;
+ a.classList.add('aberta');a.setAttribute('aria-expanded','true');
+ const p=a.closest('.txt>*'),grade=a.closest('.quatro'),item=a.closest('.dez>li,.lacos>li');
+ if(p){const lado=innerWidth>=1060&&!p.closest('.curto')&&!p.matches('.ultima');if(lado){p.before(g);let n=0;for(const x of p.parentNode.children)if(x!==g){x.style.gridRow=++n;if(x===p)g.style.gridRow=n}}else{for(const x of p.parentNode.children)x.style.gridRow='';p.after(g)}}
+ else if(grade)grade.append(g);
+ else if(item&&item.matches('.dez>li')){const li=document.createElement('li');li.className='glosa';li._a=a;li.innerHTML=g.innerHTML;item.after(li)}
+ else if(item)item.append(g);else (a.closest('p,h2')||a).after(g);
+ const c=document.querySelector('.glosa').getBoundingClientRect();if(c.bottom>innerHeight-70)scrollBy({top:Math.min(c.bottom-innerHeight+90,a.getBoundingClientRect().top-80),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
+mostra()}
+</script></body></html>
