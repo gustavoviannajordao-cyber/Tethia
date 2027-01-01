@@ -12,3 +12,5 @@ A capacidade de não envelhecer e ter uma excelente saúde e recuperação, mas 
 
 A imortalidade dos Filhos de [[Tëchnos]]:
 A capacidade de não envelhecer contanto que estejam sempre descobrindo coisas novas, em aventuras e em movimento. O ser que recebe esse dom e vive uma vida monótona volta a se tornar mortal e o perde.
+
+Além desses três tipos, há a imortalidade de [[Rebecca]], uma magia que ela criou somente para si: sempre volta da morte, contanto que alguém se lembre dela.

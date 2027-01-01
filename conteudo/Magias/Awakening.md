@@ -7,3 +7,5 @@ O Awakening é uma [[Bênção Divina]] que [[Schiëlla]], a deusa da magia, con
 Ele libera em cada mago uma magia muito forte, ligada ao seu estilo de conjuração e à sua natureza.
 
 O poder não vem pronto com o cargo: precisa ser despertado, o que costuma exigir idade e tempo como Mago Santo. Os mais novos do grupo, [[Kevyn Sunfyre]] e Melissa Coldgrave, ainda não conseguiram.
+
+O de [[Rebecca]], filha adotiva da deusa, é uma magia de [[Imortalidade]] que ela mesma criou: sempre volta da morte, contanto que alguém se lembre dela.
