@@ -15,6 +15,7 @@ Alguns deles morreram na [[Guerra Civil de Wynnia]].
 - [[Sebastian Icepearl]], diretor de Casselia
 - [[Edward Alabaster]], líder da casa [[Alabaster]]
 - [[Vidal Jadespell]]
+- [[Rebecca]], filha adotiva de Schiëlla, desde a seleção inicial
 - [[Nathaliya Moonlight]], antiga integrante
 - Alexander Blackblood, da casa [[Blackblood]], morto por Nathaliya
 - Dener Coldgrave, da casa [[Coldgrave]], morto como traidor
