@@ -1,6 +1,7 @@
 ---
 categoria: deuses
 origem: montada
+retrato: Schiëlla.jpg
 ficha:
   Domínio: Magia
   Panteão: '[[Panteão Luminoso]]'

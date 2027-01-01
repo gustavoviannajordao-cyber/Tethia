@@ -42,6 +42,7 @@ O texto da página começa aqui.
 - `categoria` (obrigatória): a seção em que a página aparece. Valores aceitos: `mundos`, `eras`, `deuses`, `entidades`, `personagens`, `casas`, `paises`, `continentes`, `regioes`, `cidades`, `lugares`, `racas`, `magias` e `conceitos`.
 - `origem` (obrigatória): `autor` para texto próprio, `montada` para página que só reúne o que as outras contam. Páginas `montada` exibem um aviso. Ao escrever o texto de verdade, troque para `autor` e o aviso some.
 - O capítulo do menu (Deuses, Lugares, Gente, Magia ou História) sai da categoria. Exceções, ilustração e resumo ficam em `apresentacao.py`. Uma página nova funciona sem ser citada lá.
+- `retrato` (opcional): o nome de uma imagem de `conteudo/imagens/`, mostrada no alto da ficha.
 - `ficha` (opcional): os dados da caixa lateral. Links nela precisam de aspas, como no exemplo.
 - `aliases` (opcional): lista de outros nomes que a busca encontra. Não servem como destino de link.
 

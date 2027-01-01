@@ -1,6 +1,7 @@
 ---
 categoria: deuses
 origem: autor
+retrato: Êstratos.jpg
 ficha:
   Domínio: Honra, coragem e honestidade
   Panteão: '[[Panteão Luminoso]]'

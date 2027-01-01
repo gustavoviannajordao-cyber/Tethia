@@ -60,6 +60,7 @@ h3 { font-size: 24px; margin: 24px 0 6px; }
 
 .ficha { background: var(--bloco); border-block: 5px solid var(--vinho); padding: 0 18px 14px; font-size: 17px; line-height: 1.4; }
 .ficha .simbolo { width: 104px; display: block; margin: 16px auto 0; }
+.ficha .retrato { width: calc(100% + 36px); max-width: none; height: auto; display: block; margin: 0 -18px; border-bottom: 2px solid var(--fio); }
 .ficha-nome { font: 700 25px/1.1 var(--titulo); color: var(--vinho); text-align: center; margin: 12px 0; }
 .ficha dl { margin: 0; } .ficha dl div { padding: 6px 0; border-top: 1px solid var(--fio); }
 .ficha dt { font-weight: 700; color: var(--vinho); } .ficha dd { margin: 0; }
@@ -105,6 +106,7 @@ a:hover > strong, a:hover > div > strong { text-decoration: underline; text-deco
   h1 { font-size: 42px; } h2 { font-size: 28px; } .tipo { margin-bottom: 16px; }
   .duas { display: flex; flex-direction: column; gap: 20px; align-items: stretch; }
   .ficha { order: -1; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; padding: 10px 14px; border-width: 4px; font-size: 17px; }
+  .ficha .retrato { width: 118px; height: 170px; object-fit: cover; object-position: 50% 15%; margin: 4px 0 0; border: 2px solid var(--fio); }
   .ficha-nome { display: none; } .ficha .simbolo { width: 66px; margin: 4px 0 0; } .ficha > dl { grid-column: 2; } .ficha > dl:nth-child(2) { grid-column: 1 / -1; } .resto { grid-column: 1 / -1; }
   .ficha dl div { border: 0; padding: 2px 0; } .ficha dt, .ficha dd { display: inline; } .ficha dt::after { content: ": "; }
   .quadros, .quadros.cinco { grid-template-columns: repeat(2, minmax(0, 1fr)); } .quadros a { height: 118px; } .ganchos { grid-template-columns: minmax(0, 1fr); } .ganchos a { grid-template-columns: 104px minmax(0, 1fr); } .ganchos img { width: 104px; height: 88px; }

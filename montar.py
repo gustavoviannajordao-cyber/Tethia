@@ -217,6 +217,12 @@ class Montador:
     def ficha(self, p):
         """O bloco lateral. No celular, o que passa de quatro linhas fica recolhido."""
         n, f, simbolo = p['nome'], list((p.get('ficha') or {}).items()), self.simbolo(p['nome'])
+        if p.get('retrato'):
+            arq = CONTEUDO / 'imagens' / str(p['retrato'])
+            if arq.exists():
+                simbolo = f'<img class="retrato" src="imagens/{html.escape(arq.name)}" alt="Retrato de {html.escape(n)}">'
+            else:
+                self.faltam_imagens.append((n, p['retrato']))
         if not f and not simbolo:
             return ''
         if p['categoria'] in ('deuses', 'entidades'):
