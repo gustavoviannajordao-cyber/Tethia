@@ -70,7 +70,7 @@ LEGENDA = {
     'wynnia': 'A ilha de Wynnia e dez luzes, uma por Mago Santo. A torre é imaginada.',
     'fortaleza': 'A fortaleza de gelo no extremo norte, onde William Paleriver criou os clones.',
     'blestemyr': 'Blestemyr e a cúpula em que Dollores Schiëlla está presa. O resto é imaginado.',
-    'negro': 'O Continente Negro e o selo que prende Makravios. A paisagem é imaginada.',
+    'negro': 'O Continente Negro e o selo que prendeu Makravios. A paisagem é imaginada.',
     'paradai': 'A ilha de Paradai, país da tecnomagia. As construções são imaginadas.',
     'alkahira': 'Alkahira. Paisagem imaginada: o texto ainda não a descreve.',
     'kyrarchia': 'Kyrarchia. Paisagem imaginada: o texto ainda não a descreve.',

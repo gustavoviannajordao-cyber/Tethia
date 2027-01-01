@@ -14,4 +14,4 @@ Nasceu em [[Wynnia]], 200 anos antes do [[Pacto Celestial]], entre os [[Humanos]
 
 Com ela, teve duas filhas: [[Dollores Schiëlla|Dollores]], apelidada de Lolla, e [[Rebecca]]. Em homenagem a ele, a deusa deu o nome de [[Casselia]] à escola de magia que deixou para Wynnia.
 
-Hoje, seu paradeiro é perdido.
+Vigiava a tranca do selo de [[Makravios]], que quebrou recentemente. Hoje, seu paradeiro é perdido.
