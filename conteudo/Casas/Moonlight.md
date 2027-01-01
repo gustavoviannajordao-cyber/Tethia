@@ -7,4 +7,4 @@ ficha:
 ---
 Os Moonlight são uma casa nobre de [[Wynnia]]. A ela pertence [[Jade Moonlight]], casada com [[Vladmir Blackblood]], da casa [[Blackblood]].
 
-Enquanto Jade e [[Nathaliya Moonlight]] servem a [[Hëllia]], [[Cecília Moonlight]] continua do lado do bem, como um dos [[10 Magos Santos]].
+Enquanto Jade e [[Nathaliya Moonlight]] servem a [[Hëllia]], [[Cecília Moonlight]], filha de Nathaliya e mãe de Jade, continua do lado do bem, como um dos [[10 Magos Santos]].

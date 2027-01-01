@@ -19,7 +19,7 @@ Alguns deles morreram na [[Guerra Civil de Wynnia]].
 - [[Sebastian Icepearl]], diretor de Casselia
 - [[Edward Alabaster]], líder da casa [[Alabaster]]
 - [[Vidal Jadespell]]
-- [[Cecília Moonlight]], da casa [[Moonlight]], neta de Nathaliya
+- [[Cecília Moonlight]], da casa [[Moonlight]], filha de Nathaliya
 - [[Dollores Schiëlla]], a Lolla, filha de Schiëlla, hoje presa em [[Blestemyr]]
 - [[Rebecca]], filha adotiva de Schiëlla, desde a seleção inicial
 - [[Nathaliya Moonlight]], antiga integrante
