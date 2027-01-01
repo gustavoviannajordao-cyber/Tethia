@@ -6,6 +6,8 @@ Os 10 Magos Santos são os [[Escolhidos]] de [[Schiëlla]] em [[Wynnia]], deixad
 
 O que torna um mago "Santo" é ser escolhido pela deusa e receber dela a magia [[Awakening]]. Por isso, o título não deve ser confundido com o dos [[Santos]], mortais canonizados após a morte. Nem todos os dez já despertaram esse poder.
 
+Quando um Mago Santo morre, os outros fazem uma votação para decidir quem ocupa a cadeira vacante.
+
 São eles que dirigem [[Casselia]], a escola de magia do país, que tem um deles, [[Sebastian Icepearl]], como diretor.
 
 Alguns deles morreram na [[Guerra Civil de Wynnia]].
