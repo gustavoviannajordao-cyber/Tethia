@@ -312,9 +312,11 @@ class Montador:
         aqui = sorted((p for p in self.p.values() if self.capitulo(p) == cap), key=lambda p: ordem(p['nome']))
         h = f'<h1>{nome}</h1>'
         if cap == 'deuses':
-            do = lambda t: [p['nome'] for p in aqui if p['categoria'] == 'deuses' and t in str(p['ficha'].get('Panteão', '-'))]
+            do = lambda t: [p['nome'] for p in aqui if p['categoria'] == 'deuses' and t in str(p['ficha'].get('Panteão') or '-')]
             h += f'<h2>{self.a("Panteão Luminoso")}</h2>{self.medalhas(do("Luminoso"))}<h2>{self.a("Panteão Temido")}</h2>{self.medalhas(do("Temido") + [p["nome"] for p in aqui if p["categoria"] == "entidades"])}'
-            h += f'<h2>Sem panteão informado</h2>{self.medalhas(do("-"))}<p class="aviso">Os símbolos são provisórios.</p>'
+            if do('-'):
+                h += f'<h2>Sem panteão informado</h2>{self.medalhas(do("-"))}'
+            h += '<p class="aviso">Os símbolos são provisórios.</p>'
             h += f'<h2>Panteões e fé</h2>{self.lista(p["nome"] for p in aqui if p["categoria"] not in ("deuses", "entidades"))}<p><a href="relacoes.html">Ver o quadro de relações dos deuses</a></p>'
         elif cap == 'historia':
             h += f'<p>Do tempo dos deuses até o ano 13 da Primeira Era. Para ver só as datas, abra a {self.a("Linha do Tempo", "linha do tempo")}.</p>{self.ganchos(self.historia)}'
