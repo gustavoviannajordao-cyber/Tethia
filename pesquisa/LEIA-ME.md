@@ -25,3 +25,4 @@
 - 2027-01-01, [Sites e livros de RPG de mesa](ttrpg/2027-01-01-sites-e-livros-de-rpg.md)
 - 2027-01-01, [Proposta: Vistas](propostas/2027-01-01-vistas.md)
 - 2027-01-01, [Revisão da proposta Vistas](revisoes/2027-01-01-proposta-vistas.md)
+- 2027-01-01, [Três rascunhos simples](propostas/2027-01-01-tres-rascunhos.md)
