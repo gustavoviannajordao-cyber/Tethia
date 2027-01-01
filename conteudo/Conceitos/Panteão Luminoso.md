@@ -12,6 +12,7 @@ Foram seus deuses que fizeram o [[Pacto Celestial]].
 
 - [[Êstratos]], a principal figura
 - [[Zöh]], esposa de Êstratos
+- [[Elpízio]], filho dos dois, morto 10 anos antes do pacto
 - [[Schiëlla]]
 - [[Fellos]]
 - [[Horphos]]

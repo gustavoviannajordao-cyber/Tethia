@@ -3,12 +3,13 @@ categoria: deuses
 origem: montada
 ficha:
   Domínio: Esperança e alquimia
+  Panteão: '[[Panteão Luminoso]]'
   Pais: '[[Êstratos]] e [[Zöh]]'
   País: '[[Alkahira]]'
   Casado com: '[[Elariel]]'
   Situação: Morto 10 anos antes do [[Pacto Celestial]]
 ---
-Elpízio é o deus da esperança e da alquimia, filho de [[Êstratos]] e [[Zöh]] e neto de [[Thalorian]] e [[Elandra]]. Foi o primeiro deus que olhos mortais viram nascer.
+Elpízio é o deus da esperança e da alquimia, filho de [[Êstratos]] e [[Zöh]] e neto de [[Thalorian]] e [[Elandra]]. Foi o primeiro deus que olhos mortais viram nascer. Fazia parte do [[Panteão Luminoso]].
 
 Era casado com [[Elariel]], sua própria criação, e amigo de [[Tëchnos]].
 
