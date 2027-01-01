@@ -237,10 +237,9 @@ class Montador:
         todos = []
         for e in q['edges']:
             a, b, v = nos[e['fromNode']], nos[e['toNode']], e['label'].lower()
-            if (a, b, v) != ('Schiëlla', 'Casselious', 'criou'):  # contradiz a página dele; aguarda o autor
-                if v not in A.VERBO:
-                    raise SystemExit(f'Quadro {QUADRO}: falta o laço "{v}" em VERBO, no apresentacao.py')
-                todos.append((a, A.VERBO[v], b))
+            if v not in A.VERBO:
+                raise SystemExit(f'Quadro {QUADRO}: falta o laço "{v}" em VERBO, no apresentacao.py')
+            todos.append((a, A.LACO_EXPLICADO.get((a, b, v), A.VERBO[v]), b))
         r = {}
         for n in {x for e in todos for x in (e[0], e[2])}:
             meus = {e[2] for e in todos if e[0] == n}
@@ -291,7 +290,7 @@ class Montador:
         if cidades:
             h += '<h2>Cidades e feudos</h2>' + self.lista(sorted(cidades, key=ordem))
         if n in lacos:
-            h += '<h2>Laços</h2><ul class="lacos">' + ''.join(f'<li>{v} {self.a(b)}</li>' if a == n else f'<li>{self.a(a)} {v if v in ("criou", "matou") else "é " + v} {html.escape(n)}</li>' for a, v, b in lacos[n]) + '</ul>'
+            h += '<h2>Laços</h2><ul class="lacos">' + ''.join(f'<li>{v} {self.a(b)}</li>' if a == n else f'<li>{self.a(a)} {v if v.startswith(("criou", "matou")) else "é " + v} {html.escape(n)}</li>' for a, v, b in lacos[n]) + '</ul>'
         cit = self.citacoes(n)
         ditas, secas = [c for c in cit if c[1]], [c for c in cit if not c[1]]
         if ditas:
@@ -402,7 +401,7 @@ class Montador:
             meus = [(t, nos[b]) for a, b, t in ar if a == i]
             if meus:
                 a = nos[i]
-                lista += f'<li><a href="{a[4]}" data-cat="{a[3]}">{html.escape(a[2])}</a><ul>' + ''.join(f'<li>{html.escape(t.lower())}: <a href="{b[4]}" data-cat="{b[3]}">{html.escape(b[2])}</a></li>' for t, b in meus) + '</ul></li>'
+                lista += f'<li><a href="{a[4]}" data-cat="{a[3]}">{html.escape(a[2])}</a><ul>' + ''.join(f'<li>{html.escape(A.LACO_EXPLICADO.get((a[2], b[2], t.lower()), t.lower()))}: <a href="{b[4]}" data-cat="{b[3]}">{html.escape(b[2])}</a></li>' for t, b in meus) + '</ul></li>'
         miolo = f'<h1>{QUADRO}</h1><p>Toque em um nome para abrir a página. No computador, passe o mouse para destacar as ligações.</p>{self.grafo(nos, ar, "Quadro de relações entre os deuses", larg, alt)}<h2>Uma a uma</h2><p>Cada linha diz o que o primeiro nome é ou fez em relação ao segundo.</p><ul class="relacoes">{lista}</ul>'
         miolo = f'<p class="trilha"><a href="secao-deuses.html">Deuses</a></p>' + miolo
         self.grava('relacoes.html', self.moldura(QUADRO, miolo, 'deuses', 'ceus', descricao='Família, alianças, rivalidades e mortes entre os deuses de Tëthia'))

@@ -100,6 +100,9 @@ COMECO = ['Pacto Celestial', 'Êstratos', 'Wynnia', 'Hëllia']
 # Verbo de cada laço do quadro "Relação dos deuses".
 VERBO = {'casado': 'casado com', 'casada': 'casada com', 'mãe': 'mãe de', 'pai': 'pai de', 'avô': 'avô de', 'avó': 'avó de', 'melhor amiga': 'melhor amiga de', 'rival/amigo': 'rival e amigo de', 'apaixonado': 'apaixonado por', 'melhores amigos': 'melhor amigo de', 'amigo': 'amigo de', 'amiga': 'amiga de', 'criou': 'criou', 'irmã': 'irmã de', 'antítese': 'antítese de', 'aliada': 'aliada de', 'aliado': 'aliado de', 'matou': 'matou', 'mestre': 'mestre de', 'filha': 'filha de'}
 
+# Laços que o quadro resume e o autor explicou: Casselious nasceu em Wynnia, entre os descendentes dos primeiros humanos de Schiëlla.
+LACO_EXPLICADO = {('Schiëlla', 'Casselious', 'criou'): 'criou os antepassados de'}
+
 # Símbolos provisórios, até o autor definir os de cada um.
 SIMBOLO = {
     'estratos': '<path d="M32 6l4 8v26h-8V14zM20 40h24v4H20zM30 44h4v10h-4zM28 54h8v4h-8z"/>',

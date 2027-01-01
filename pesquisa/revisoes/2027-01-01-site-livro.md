@@ -15,6 +15,6 @@ Feita por um revisor separado de quem programou, em 1400, 1920 e 390 px, com pá
 | Tempo sem base em Elariel e no Pacto Celestial | Retirado |
 | Busca sem letras invertidas, imagem com tamanho, região com apelido, busca sem JavaScript, miniaturas, código morto | Corrigido |
 
-**Em aberto, para o autor:** o quadro diz que Schiëlla criou Casselious, e a página dele diz que nasceu em Wynnia. O quadro ficou como está, e o laço não aparece nas duas páginas.
+**Resolvido pelo autor em 2027-01-01:** Casselious nasceu em Wynnia. O "criou" do quadro é indireto: Schiëlla criou os primeiros humanos de lá, de quem ele descende. O site mostra "criou os antepassados de".
 
 **Não verificado:** celular físico e outros navegadores além do Chromium. As correções foram conferidas por teste automático e capturas, sem nova passagem do revisor.
