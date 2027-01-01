@@ -1,6 +1,7 @@
 ---
 categoria: deuses
 origem: autor
+retrato: Zöh.jpg
 ficha:
   Domínio: Vida
   Pais: '[[Thalorian]] e [[Elandra]]'
