@@ -8,7 +8,7 @@ O que torna um mago "Santo" é ser escolhido pela deusa e receber dela a magia [
 
 Quando um Mago Santo morre, os outros fazem uma votação para decidir quem ocupa a cadeira vacante. Basta a maioria, sem precisar de unanimidade. Não oficialmente, porém, alguns votos parecem pesar mais que outros, porque certos membros são mais respeitados, como [[Dollores Schiëlla|Lolla]].
 
-Foi por votação que entraram [[Melissa Coldgrave]] e [[Kevyn Sunfyre]].
+Foi por votação que entraram [[Melissa Coldgrave]] e [[Kevyn Sunfyre]]. A cadeira que era de [[Nathaliya Moonlight]] ainda está vazia.
 
 São eles que dirigem [[Casselia]], a escola de magia do país, que tem um deles, [[Sebastian Icepearl]], como diretor.
 

@@ -10,7 +10,7 @@ ficha:
   Serve a: '[[Hëllia]]'
   Situação: Ressuscitada
 ---
-Nathaliya Moonlight, da casa [[Moonlight]], foi um dos [[10 Magos Santos]] de [[Wynnia]] e ficou conhecida por trair o próprio país para servir a [[Hëllia]]. É mãe de [[Cecília Moonlight]] e avó de [[Jade Moonlight]].
+Nathaliya Moonlight, da casa [[Moonlight]], foi um dos [[10 Magos Santos]] de [[Wynnia]] e ficou conhecida por trair o próprio país para servir a [[Hëllia]]. É mãe de [[Cecília Moonlight]] e avó de [[Jade Moonlight]]. Sua cadeira entre os dez ainda está vazia.
 
 Antes disso, já havia se posicionado contra a entrada da plebe em [[Casselia]].
 
