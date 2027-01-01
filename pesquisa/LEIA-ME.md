@@ -5,6 +5,7 @@
 | `ferramentas/legendkeeper/` | LegendKeeper |
 | `ferramentas/world-anvil/` | World Anvil |
 | `ferramentas/outras/` | Outras ferramentas de mundos de RPG |
+| `ttrpg/` | Sites e livros de RPG de mesa |
 | `referencias/` | Sites narrativos, atlas e outras formas de contar um mundo |
 | `comparacao/` | O que a pesquisa significa para os textos de Tëthia |
 | `propostas/` | Propostas de layout |
@@ -21,3 +22,6 @@
 - 2026-12-31, [A pesquisa diante dos textos](comparacao/2026-12-31-pesquisa-e-textos.md)
 - 2026-12-31, [Proposta de layout: Lugares](propostas/2026-12-31-lugares.md)
 - 2026-12-31, [Revisão da proposta Lugares](revisoes/2026-12-31-proposta-lugares.md)
+- 2027-01-01, [Sites e livros de RPG de mesa](ttrpg/2027-01-01-sites-e-livros-de-rpg.md)
+- 2027-01-01, [Proposta: Vistas](propostas/2027-01-01-vistas.md)
+- 2027-01-01, [Revisão da proposta Vistas](revisoes/2027-01-01-proposta-vistas.md)

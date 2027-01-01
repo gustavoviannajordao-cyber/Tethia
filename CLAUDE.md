@@ -20,6 +20,8 @@ Leia `README.md` para saber como a wiki é organizada, escrita e montada.
 
 Toda pesquisa feita para este projeto fica salva em `pesquisa/`, organizada em subpastas. Não deixe resultado de pesquisa só na conversa.
 
+Tëthia é um mundo de RPG de mesa: fantasia medieval, alta fantasia com poderes extremos (magos, conjuradores), com base em Tolkien. Toda pesquisa parte daí: D&D, Pathfinder, Savage Worlds, Draw Steel e parecidos. A referência de site que o autor deu é https://lucd20.github.io/divindra.
+
 - Antes de pesquisar, veja em `pesquisa/LEIA-ME.md` se o assunto já foi coberto.
 - Salve cada pesquisa na subpasta do assunto. Se nenhuma servir, crie outra e acrescente-a ao índice.
 - Nome do arquivo: `AAAA-MM-DD-assunto.md`.
