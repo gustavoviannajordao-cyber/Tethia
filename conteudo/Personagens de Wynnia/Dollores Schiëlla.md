@@ -6,11 +6,14 @@ aliases:
 ficha:
   Apelido: Lolla
   Natureza: Semideusa
+  Título: Um dos [[10 Magos Santos]]
   Pais: '[[Schiëlla]] e [[Casselious]]'
   Irmã: '[[Rebecca]]'
   Situação: Presa em [[Blestemyr]]
 ---
 Dollores Schiëlla, mais conhecida pelo apelido Lolla, é uma semideusa, filha da deusa da magia, [[Schiëlla]], e de [[Casselious]]. É irmã de [[Rebecca]].
+
+É um dos [[10 Magos Santos]] de [[Wynnia]] e um dos membros mais respeitados do grupo.
 
 No ano 13 da [[Primeira Era]], foi derrotada por [[Nathaliya Moonlight]], que havia voltado da morte, e levada por ela.
 
