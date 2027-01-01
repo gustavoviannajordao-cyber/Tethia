@@ -11,7 +11,7 @@ Leia `README.md` para saber como a wiki é organizada, escrita e montada.
 
 ## Montagem
 
-- `docs/` é gerado e apagado a cada montagem. Mude `conteudo/`, `assets/` ou `montar.py`, nunca `docs/`.
+- `docs/` é gerado e apagado a cada montagem. Mude `conteudo/`, `assets/`, `apresentacao.py` ou `montar.py`, nunca `docs/`.
 - Depois de mudar qualquer um deles, rode `python3 montar.py` (dependências: `markdown` e `pyyaml`). A saída não pode ter a linha `Links sem página`: o programa termina sem erro mesmo com links quebrados.
 - O aviso `Imagens que faltam` já existe, porque os arquivos não estão no repositório. Confira só se a sua mudança não acrescentou outras.
 - Muitos leitores usam o celular: confira mudanças visuais também em tela estreita.

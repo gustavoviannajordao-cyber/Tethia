@@ -1,6 +1,6 @@
 # Três rascunhos simples
 
-**Estado:** aguardando a escolha do autor.
+**Estado:** o autor escolheu o Livro em 2027-01-01. Ele é o layout do site.
 
 **Protótipo:** `python3 pesquisa/propostas/rascunhos/montar.py`. Os três usam os mesmos textos, para comparar só o layout.
 

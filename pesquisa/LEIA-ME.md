@@ -26,3 +26,4 @@
 - 2027-01-01, [Proposta: Vistas](propostas/2027-01-01-vistas.md)
 - 2027-01-01, [Revisão da proposta Vistas](revisoes/2027-01-01-proposta-vistas.md)
 - 2027-01-01, [Três rascunhos simples](propostas/2027-01-01-tres-rascunhos.md)
+- 2027-01-01, [Revisão do site no estilo Livro](revisoes/2027-01-01-site-livro.md)
