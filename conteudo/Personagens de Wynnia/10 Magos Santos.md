@@ -8,13 +8,13 @@ O que torna um mago "Santo" é ser escolhido pela deusa e receber dela a magia [
 
 Quando um Mago Santo morre, os outros fazem uma votação para decidir quem ocupa a cadeira vacante. Basta a maioria, sem precisar de unanimidade. Não oficialmente, porém, alguns votos parecem pesar mais que outros, porque certos membros são mais respeitados, como [[Dollores Schiëlla|Lolla]].
 
-Foi por votação que entraram [[Melissa Coldgrave]] e [[Kevyn Sunfyre]]. A cadeira que era de [[Nathaliya Moonlight]] ainda está vazia.
+Foi por votação que entraram [[Melissa Coldgrave]] e [[Kevyn Sunfyre]].
 
 São eles que dirigem [[Casselia]], a escola de magia do país, que tem um deles, [[Sebastian Icepearl]], como diretor.
 
 Alguns deles morreram na [[Guerra Civil de Wynnia]].
 
-## Magos conhecidos, atuais e antigos
+## Magos atuais
 
 - [[Sebastian Icepearl]], diretor de Casselia
 - [[Edward Alabaster]], líder da casa [[Alabaster]]
@@ -22,10 +22,15 @@ Alguns deles morreram na [[Guerra Civil de Wynnia]].
 - [[Cecília Moonlight]], da casa [[Moonlight]], filha de Nathaliya
 - [[Dollores Schiëlla]], a Lolla, filha de Schiëlla, hoje presa em [[Blestemyr]]
 - [[Rebecca Midnight]], líder da casa [[Midnight]] e filha adotiva de Schiëlla, desde a seleção inicial
-- [[Nathaliya Moonlight]], antiga integrante
-- Alexander Blackblood, da casa [[Blackblood]], morto por Cecília
-- [[Walter Skyrider]], o mais velho, e o mais poderoso depois de Lolla, morto por Nathaliya com um golpe pelas costas e substituído pelo filho
 - [[Oliver Skyrider]], filho de Walter, que assumiu o lugar dele
-- Dener Coldgrave, da casa [[Coldgrave]], morto como traidor
 - Melissa Coldgrave, filha de Dener, que assumiu o lugar dele
 - [[Kevyn Sunfyre]], da casa [[Sunfyre]], que assumiu o lugar dos Blackblood
+
+A décima cadeira, que era de Nathaliya, está vazia.
+
+## Antigos integrantes
+
+- [[Nathaliya Moonlight]], que traiu o país e foi ressuscitada por Hëllia
+- Alexander Blackblood, da casa [[Blackblood]], morto por Cecília
+- [[Walter Skyrider]], o mais velho, e o mais poderoso depois de Lolla, morto por Nathaliya com um golpe pelas costas e substituído pelo filho
+- Dener Coldgrave, da casa [[Coldgrave]], morto como traidor
