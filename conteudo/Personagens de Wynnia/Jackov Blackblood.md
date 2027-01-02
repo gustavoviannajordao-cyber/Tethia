@@ -2,4 +2,4 @@
 categoria: personagens
 origem: montada
 ---
-Jackov Blackblood, da casa [[Blackblood]], está entre os membros da família mortos por [[Nathaliya Moonlight]].
+Jackov Blackblood, da casa [[Blackblood]], foi morto por [[Cecília Moonlight]] na [[Guerra Civil de Wynnia]].

@@ -13,7 +13,7 @@ Cecília Moonlight, da casa [[Moonlight]], é um dos [[10 Magos Santos]] de [[Wy
 
 Continua do lado do bem e no cargo, mas arrasada porque tanto a filha quanto a mãe foram para o lado do mal. Ela não sabe que Jade está grávida.
 
-Na [[Guerra Civil de Wynnia]], foi ela, com a mãe, quem mais matou os [[Blackblood]], quando os Magos Santos invadiram a casa deles.
+Na [[Guerra Civil de Wynnia]], foi ela, com a mãe, quem mais matou os [[Blackblood]], quando os Magos Santos invadiram a casa deles. Foi Cecília quem matou [[Alexander Blackblood|Alexander]] e [[Jackov Blackblood|Jackov]].
 
 ## Awakening
 

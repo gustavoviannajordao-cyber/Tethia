@@ -23,7 +23,8 @@ Alguns deles morreram na [[Guerra Civil de Wynnia]].
 - [[Dollores Schiëlla]], a Lolla, filha de Schiëlla, hoje presa em [[Blestemyr]]
 - [[Rebecca Midnight]], líder da casa [[Midnight]] e filha adotiva de Schiëlla, desde a seleção inicial
 - [[Nathaliya Moonlight]], antiga integrante
-- Alexander Blackblood, da casa [[Blackblood]], morto por Nathaliya
+- Alexander Blackblood, da casa [[Blackblood]], morto por Cecília
+- [[Walter Skyrider]], o mais velho e mais poderoso de Wynnia, morto por Nathaliya com um golpe pelas costas
 - Dener Coldgrave, da casa [[Coldgrave]], morto como traidor
 - Melissa Coldgrave, filha de Dener, que assumiu o lugar dele
 - [[Kevyn Sunfyre]], da casa [[Sunfyre]], que assumiu o lugar dos Blackblood

@@ -6,7 +6,7 @@ A Guerra Civil de Wynnia foi um conflito que dividiu [[Wynnia]] durante a [[Prim
 
 Com o tempo, a traição das famílias envolvidas ficou escancarada para o país inteiro. Os [[Blackblood]] foram mortos, com exceção de [[Vladmir Blackblood]], e Dener Coldgrave, da casa [[Coldgrave]], também morreu como traidor.
 
-Alguns dos Magos Santos morreram no conflito.
+Alguns dos Magos Santos morreram no conflito. Entre eles estava [[Walter Skyrider]], o mais velho e mais poderoso de Wynnia, morto por Nathaliya com um golpe pelas costas.
 
 ## Os clones
 
@@ -22,7 +22,7 @@ Foi uma guerra muito grande. Começou com a investigação de [[Kevyn Sunfyre]] 
 
 Kevyn fez tratados e amizades com algumas casas, como a [[GreatTide]] e a [[Moonlight]]. O tratado com [[Nathaliya Moonlight]] servia só para destruir os Blackblood, e ela não contou que queria prejudicar [[Wynnia]].
 
-Por fim, todos os planos vazaram, com a ajuda do próprio Kevyn, e chegaram aos Magos Santos. Eles invadiram a casa Blackblood e impediram o plano. Os Blackblood foram mortos ali, principalmente pelas duas Moonlight, [[Cecília Moonlight|Cecília]] e Nathaliya. Só [[Vladmir Blackblood]] fugiu. [[Dener Coldgrave]] foi morto com a ajuda de Kevyn.
+Por fim, todos os planos vazaram, com a ajuda do próprio Kevyn, e chegaram aos Magos Santos. Eles invadiram a casa Blackblood e impediram o plano. Os Blackblood foram mortos ali, principalmente pelas duas Moonlight, [[Cecília Moonlight|Cecília]] e Nathaliya. Foi Cecília quem matou [[Alexander Blackblood|Alexander]] e [[Jackov Blackblood|Jackov]]. Só [[Vladmir Blackblood]] fugiu. [[Dener Coldgrave]] foi morto com a ajuda de Kevyn.
 
 ## O ataque a Sebastian
 
