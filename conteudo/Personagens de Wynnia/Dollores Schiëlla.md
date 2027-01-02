@@ -16,6 +16,8 @@ Dollores Schiëlla, mais conhecida pelo apelido Lolla, é uma semideusa, filha d
 
 É um dos [[10 Magos Santos]] de [[Wynnia]] e um dos membros mais respeitados do grupo. É também considerada a mais poderosa, à frente de [[Walter Skyrider]], embora isso seja discutido: muito do seu poder vem da mãe, inclusive os [[Olhos de Schiëlla]]. Por ser semideusa, já nasceu com muito mais [[Mana|mana]].
 
+Seu cabelo é naturalmente ruivo, mas ela mesma o tinge de preto.
+
 Ficou depressiva depois que a mãe partiu com o [[Pacto Celestial]].
 
 No ano 13 da [[Primeira Era]], foi derrotada por [[Nathaliya Moonlight]], que havia voltado da morte, e levada por ela.
