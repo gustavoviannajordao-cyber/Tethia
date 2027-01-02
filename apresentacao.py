@@ -27,7 +27,7 @@ RESUMO = {
 'Kyrarchia': 'Foi o país de Ágrios. Hoje é governada por Feyla Hëllia, que derrotou o Escolhido dele.',
 'Paradai': 'Ilha próxima de Alkahira, país de Tëchnos. É governada oficialmente por Jeremias, que a controla ao lado de Sophie Hëllia.',
 'Melissa Coldgrave': 'Filha de Dener Coldgrave, assumiu o lugar do pai entre os 10 Magos Santos.',
-'Alexander Blackblood': 'Foi um dos 10 Magos Santos e servia a Hëllia. Foi morto por Nathaliya Moonlight.',
+'Alexander Blackblood': 'Foi um dos 10 Magos Santos e servia a Hëllia. Foi morto por Cecília Moonlight.',
 'Dener Coldgrave': 'Foi um dos 10 Magos Santos. Desmascarado como traidor, morreu na Guerra Civil de Wynnia.',
 'Nathaliya Moonlight': 'Foi um dos 10 Magos Santos e traiu o próprio país para servir a Hëllia, que a ressuscitou.',
 'Hëllia': 'Deusa do Panteão Temido e criadora de Blestemyr. Ficou no mundo sem corpo e agora está para nascer como filha de Vladmir Blackblood e Jade Moonlight.',
