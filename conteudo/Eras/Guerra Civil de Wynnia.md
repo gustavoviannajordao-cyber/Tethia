@@ -12,7 +12,7 @@ Alguns dos Magos Santos morreram no conflito.
 
 Foi uma guerra muito grande. Começou com a investigação de [[Kevyn Sunfyre]] sobre a casa [[Blackblood]], com a ajuda de [[Laura Midnight]], filha de [[Rebecca Midnight]].
 
-Kevyn fez tratados e amizades com algumas casas, como a [[Greytide]] e a [[Moonlight]]. O tratado com [[Nathaliya Moonlight]] servia só para destruir os Blackblood, e ela não contou que queria prejudicar [[Wynnia]].
+Kevyn fez tratados e amizades com algumas casas, como a [[GreatTide]] e a [[Moonlight]]. O tratado com [[Nathaliya Moonlight]] servia só para destruir os Blackblood, e ela não contou que queria prejudicar [[Wynnia]].
 
 Por fim, todos os planos vazaram, com a ajuda do próprio Kevyn, e chegaram aos Magos Santos. Eles invadiram a casa Blackblood e impediram o plano. Os Blackblood foram mortos ali, principalmente pelas duas Moonlight, [[Cecília Moonlight|Cecília]] e Nathaliya. [[Dener Coldgrave]] foi morto com a ajuda de Kevyn.
 
