@@ -1,6 +1,7 @@
 ---
 categoria: personagens
 origem: autor
+retrato: Richard Fatewill.jpg
 ficha:
   Título: Grão-Duque, Protetor da Primavera
   Casa: '[[Fatewill]]'
