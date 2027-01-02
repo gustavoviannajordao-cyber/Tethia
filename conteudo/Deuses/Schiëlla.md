@@ -10,6 +10,7 @@ ficha:
   Casada com: '[[Casselious]]'
   Filhas: '[[Dollores Schiëlla]] e [[Rebecca Midnight|Rebecca]] (adotiva)'
   Bênção: '[[Awakening]]'
+  Poder de família: '[[Olhos de Schiëlla]]'
   Sucessores: '[[10 Magos Santos]]'
   Situação: Deixou o mundo com o [[Pacto Celestial]]
 ---
@@ -18,6 +19,8 @@ Schiëlla é a deusa da magia. No [[Panteão Luminoso]], foi uma das figuras pri
 É ligada a [[Wynnia]], onde criou os primeiros [[Humanos]] do país. Criou também os [[Halflings]], que deu de presente a [[Zöh]].
 
 É casada com [[Casselious]], com quem teve duas filhas: [[Dollores Schiëlla|Dollores]], apelidada de Lolla, e [[Rebecca Midnight|Rebecca]], que é adotiva.
+
+Criou os [[Olhos de Schiëlla]], um poder que só os membros da sua família têm.
 
 ## O que deixou em Wynnia
 

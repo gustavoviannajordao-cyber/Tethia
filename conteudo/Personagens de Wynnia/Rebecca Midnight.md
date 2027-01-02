@@ -17,7 +17,7 @@ Rebecca Midnight é a fundadora e líder da casa [[Midnight]], de [[Wynnia]]. É
 
 É um dos [[10 Magos Santos]] de [[Wynnia]], desde a seleção inicial.
 
-Schiëlla a adotou sem dizer o motivo, e não se sabe o que houve com seus pais de sangue.
+Schiëlla a adotou sem dizer o motivo, e não se sabe o que houve com seus pais de sangue. Por não ser filha de sangue, não tem os [[Olhos de Schiëlla]].
 
 Em geral, dá-se bem com Lolla, mas é meio decepcionada por ela ter ficado depressiva depois que Schiëlla partiu com o [[Pacto Celestial]]. Não liga muito para a plebe de [[Casselia]].
 
