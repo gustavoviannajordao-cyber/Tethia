@@ -4,8 +4,9 @@ origem: montada
 ficha:
   Região: '[[Ignosi]]'
   Líder: '[[Richard Fatewill]]'
+  Símbolo: Leão
 ---
-Os Fatewill são uma casa nobre de [[Ignosi]] e uma das mais influentes das [[Terras de Êstratos]], tanto na guerra quanto na diplomacia. São os mais ricos da região, cuja grande riqueza vem das minas e forjas das casas nobres, sobretudo as deles e as dos [[Firewood]], com quem disputam influência apesar da aliança por casamento.
+Os Fatewill são uma casa nobre de [[Ignosi]] e uma das mais influentes das [[Terras de Êstratos]], tanto na guerra quanto na diplomacia. São os mais ricos da região, cuja grande riqueza vem das minas e forjas das casas nobres, sobretudo as deles e as dos [[Firewood]], com quem disputam influência apesar da aliança por casamento. O leão é um símbolo da casa.
 
 O atual líder é [[Richard Fatewill]], que vive no [[Alvorhant Keep]], em [[Foundrock]]. O [[Grão-Ducado dos Fatewill]], governado há séculos pela família, está sob o comando de seu irmão mais novo, [[Robert Fatewill]].
 
