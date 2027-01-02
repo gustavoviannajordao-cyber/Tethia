@@ -12,4 +12,4 @@ No tempo em que [[Schiëlla]] ainda estava em [[Tëthia]], eram servos dos [[Sun
 
 Mesmo assim, [[Schiëlla]] escolheu os Blackblood para os [[10 Magos Santos]]. Não se sabe por quê, e se ela sabia do massacre é uma intriga até hoje.
 
-Hoje, toda [[Wynnia]] sabe que a família era traidora do país e servia a [[Hëllia]]. Quase todos foram mortos por [[Nathaliya Moonlight]], quando ela ainda se passava por aliada do país, embora os dois lados servissem à mesma deusa. Entre os mortos estavam Alexander Blackblood, um dos [[10 Magos Santos]], e Jackov Blackblood. Vladmir foi o único sobrevivente e fugiu com Jade.
+Hoje, toda [[Wynnia]] sabe que a família era traidora do país e servia a [[Hëllia]]. Quase todos foram mortos, principalmente por [[Cecília Moonlight]] e por [[Nathaliya Moonlight]], quando esta ainda se passava por aliada do país, embora os dois lados servissem à mesma deusa. Entre os mortos estavam Alexander Blackblood, um dos [[10 Magos Santos]], e Jackov Blackblood. Vladmir foi o único sobrevivente e fugiu com Jade.

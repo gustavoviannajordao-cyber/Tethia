@@ -10,9 +10,10 @@ ficha:
   Raça: '[[Humanos|Humana]]'
   Pais adotivos: '[[Schiëlla]] e [[Casselious]]'
   Irmã adotiva: '[[Dollores Schiëlla]]'
+  Filha: '[[Laura Midnight]]'
   Magia: Imortalidade própria, seu [[Awakening]]
 ---
-Rebecca Midnight é a fundadora e líder da casa [[Midnight]], de [[Wynnia]]. É humana, filha adotiva da deusa [[Schiëlla]] e de [[Casselious]], e irmã adotiva de [[Dollores Schiëlla|Dollores]].
+Rebecca Midnight é a fundadora e líder da casa [[Midnight]], de [[Wynnia]]. É humana, filha adotiva da deusa [[Schiëlla]] e de [[Casselious]], e irmã adotiva de [[Dollores Schiëlla|Dollores]]. Tem uma filha, [[Laura Midnight]].
 
 É um dos [[10 Magos Santos]] de [[Wynnia]], desde a seleção inicial.
 
