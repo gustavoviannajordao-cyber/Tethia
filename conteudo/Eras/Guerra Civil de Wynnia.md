@@ -14,7 +14,7 @@ Foi uma guerra muito grande. Começou com a investigação de [[Kevyn Sunfyre]] 
 
 Kevyn fez tratados e amizades com algumas casas, como a [[GreatTide]] e a [[Moonlight]]. O tratado com [[Nathaliya Moonlight]] servia só para destruir os Blackblood, e ela não contou que queria prejudicar [[Wynnia]].
 
-Por fim, todos os planos vazaram, com a ajuda do próprio Kevyn, e chegaram aos Magos Santos. Eles invadiram a casa Blackblood e impediram o plano. Os Blackblood foram mortos ali, principalmente pelas duas Moonlight, [[Cecília Moonlight|Cecília]] e Nathaliya. [[Dener Coldgrave]] foi morto com a ajuda de Kevyn.
+Por fim, todos os planos vazaram, com a ajuda do próprio Kevyn, e chegaram aos Magos Santos. Eles invadiram a casa Blackblood e impediram o plano. Os Blackblood foram mortos ali, principalmente pelas duas Moonlight, [[Cecília Moonlight|Cecília]] e Nathaliya. Só [[Vladmir Blackblood]] fugiu. [[Dener Coldgrave]] foi morto com a ajuda de Kevyn.
 
 ## Os clones
 
