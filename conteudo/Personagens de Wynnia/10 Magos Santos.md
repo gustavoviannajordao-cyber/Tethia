@@ -25,6 +25,7 @@ Alguns deles morreram na [[Guerra Civil de Wynnia]].
 - [[Nathaliya Moonlight]], antiga integrante
 - Alexander Blackblood, da casa [[Blackblood]], morto por Cecília
 - [[Walter Skyrider]], o mais velho, e o mais poderoso depois de Lolla, morto por Nathaliya com um golpe pelas costas e substituído pelo filho
+- [[Oliver Skyrider]], filho de Walter, que assumiu o lugar dele
 - Dener Coldgrave, da casa [[Coldgrave]], morto como traidor
 - Melissa Coldgrave, filha de Dener, que assumiu o lugar dele
 - [[Kevyn Sunfyre]], da casa [[Sunfyre]], que assumiu o lugar dos Blackblood
