@@ -235,7 +235,7 @@ class Montador:
     def lacos(self):
         """Os laços do quadro dos deuses, por página: {nome: [(de, verbo, para)]}"""
         q = json.loads((CONTEUDO / f'Conceitos/{QUADRO}.canvas').read_text(encoding='utf8'))
-        por = {slug(n): n for n in self.p} | {'lolla': 'Dollores Schiëlla'}
+        por = {slug(n): n for n in self.p} | {'lolla': 'Dollores Schiëlla', 'rebecca': 'Rebecca Midnight'}
         for n in q['nodes']:
             if slug(n['text']) not in por:
                 raise SystemExit(f'Quadro {QUADRO}: "{n["text"]}" não tem página')
@@ -396,7 +396,7 @@ class Montador:
 
     def relacoes(self):
         q = json.loads((CONTEUDO / f'Conceitos/{QUADRO}.canvas').read_text(encoding='utf8'))
-        por = {slug(n): n for n in self.p} | {'lolla': 'Dollores Schiëlla'}
+        por = {slug(n): n for n in self.p} | {'lolla': 'Dollores Schiëlla', 'rebecca': 'Rebecca Midnight'}
         nos = {}
         mx, my = min(n['x'] for n in q['nodes']), min(n['y'] for n in q['nodes'])
         for n in q['nodes']:

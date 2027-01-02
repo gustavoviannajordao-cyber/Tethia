@@ -10,5 +10,5 @@ O poder não vem pronto com o cargo: precisa ser despertado, o que costuma exigi
 
 ## Conhecidos
 
-- **[[Rebecca]]:** uma magia de [[Imortalidade]] que ela mesma criou: sempre volta da morte, contanto que alguém se lembre dela.
+- **[[Rebecca Midnight|Rebecca]]:** uma magia de [[Imortalidade]] que ela mesma criou: sempre volta da morte, contanto que alguém se lembre dela.
 - **[[Cecília Moonlight]]:** cria bolhas de trovão nos céus, que caem onde ela quer. Cada golpe certeiro faz cair vários raios no oponente e fortifica sua lâmina.

@@ -46,7 +46,7 @@ VISTA = {k: v for v, l in {
  'floresta': 'Floresta do Fim,Makravios,Era Mitológica,Rowan Fatewill',
  'negro': 'Continente Negro,Demônios,Panteão Temido',
  'uranos': 'Uranos,Thalorian,Elandra,Zöh,Elfos,Igreja de Zöh,Imortalidade,Magia Vital',
- 'montanhas': 'Montanhas Infinitas,Horphos,Anões', 'wynnia': 'Wynnia,Schiëlla,Awakening,10 Magos Santos,Rebecca',
+ 'montanhas': 'Montanhas Infinitas,Horphos,Anões', 'wynnia': 'Wynnia,Schiëlla,Awakening,10 Magos Santos,Rebecca Midnight',
  'escola': 'Casselia,Casselious,Magia', 'fortaleza': 'William Paleriver,Guerra Civil de Wynnia',
  'blestemyr': 'Blestemyr,Hëllia,Vampiros,Ritual da volta de Hëllia,Disputa pela coroa de Blestemyr,Dollores Schiëlla,Vladmir Blackblood,Jade Moonlight,Sophie Hëllia,Anjos,Blackblood',
  'paradai': 'Paradai,Tëchnos,Gnomos,Yumiko,Ryland', 'alkahira': 'Alkahira,Posthomos,Elpízio,Elariel,Sekmeth,Khenras,Dorika,Uruks,Profeta Sekmeth',

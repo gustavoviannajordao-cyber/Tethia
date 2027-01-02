@@ -52,7 +52,7 @@ VERBO = {'casado': 'casado com', 'casada': 'casada com', 'mãe': 'mãe de', 'pai
 def limpo(h): return re.sub(r' ([,.;:])', r'\1', re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', h)))).strip()
 def frases(h): return re.split(r'(?<=[.!?])\s+(?=\u0001?[A-ZÁÉÊÍÓÚÂÔ])', limpo(h))
 q = json.loads((RAIZ/'conteudo/Conceitos/Relação dos deuses.canvas').read_text(encoding='utf8'))
-por = {s(n): n for n in P} | {'lolla': 'Dollores Schiëlla'}
+por = {s(n): n for n in P} | {'lolla': 'Dollores Schiëlla', 'rebecca': 'Rebecca Midnight'}
 ident = {n['id']: por[s(n['text'])] for n in q['nodes']}
 rel = {}
 for e in q['edges']:

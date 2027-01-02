@@ -21,7 +21,7 @@ Alguns deles morreram na [[Guerra Civil de Wynnia]].
 - [[Vidal Jadespell]]
 - [[Cecília Moonlight]], da casa [[Moonlight]], filha de Nathaliya
 - [[Dollores Schiëlla]], a Lolla, filha de Schiëlla, hoje presa em [[Blestemyr]]
-- [[Rebecca]], filha adotiva de Schiëlla, desde a seleção inicial
+- [[Rebecca Midnight]], líder da casa [[Midnight]] e filha adotiva de Schiëlla, desde a seleção inicial
 - [[Nathaliya Moonlight]], antiga integrante
 - Alexander Blackblood, da casa [[Blackblood]], morto por Nathaliya
 - Dener Coldgrave, da casa [[Coldgrave]], morto como traidor
