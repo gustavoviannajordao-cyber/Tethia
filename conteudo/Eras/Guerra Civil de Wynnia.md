@@ -6,7 +6,7 @@ A Guerra Civil de Wynnia foi um conflito que dividiu [[Wynnia]] durante a [[Prim
 
 Com o tempo, a traição das famílias envolvidas ficou escancarada para o país inteiro. Os [[Blackblood]] foram mortos, com exceção de [[Vladmir Blackblood]], e Dener Coldgrave, da casa [[Coldgrave]], também morreu como traidor.
 
-Alguns dos Magos Santos morreram no conflito. Entre eles estava [[Walter Skyrider]], o mais velho e mais poderoso de Wynnia, morto por Nathaliya com um golpe pelas costas.
+Alguns dos Magos Santos morreram no conflito. Entre eles estava [[Walter Skyrider]], o mais velho deles e um dos mais poderosos, morto por Nathaliya com um golpe pelas costas.
 
 ## Os clones
 

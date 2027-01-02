@@ -14,7 +14,7 @@ Nathaliya Moonlight, da casa [[Moonlight]], foi um dos [[10 Magos Santos]] de [[
 
 Antes disso, já havia se posicionado contra a entrada da plebe em [[Casselia]].
 
-Na guerra, matou [[Walter Skyrider]], o mais velho e mais poderoso mago de Wynnia, com um golpe pelas costas.
+Na guerra, matou [[Walter Skyrider]], o mais velho dos Magos Santos e um dos mais poderosos, com um golpe pelas costas.
 
 Após a [[Guerra Civil de Wynnia]], tentou matar [[Sebastian Icepearl]], mas foi impedida por [[Dollores Schiëlla]] e se sacrificou, fechando uma etapa do [[Ritual da volta de Hëllia]].
 
