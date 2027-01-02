@@ -15,6 +15,8 @@ Dollores Schiëlla, mais conhecida pelo apelido Lolla, é uma semideusa, filha d
 
 É um dos [[10 Magos Santos]] de [[Wynnia]] e um dos membros mais respeitados do grupo.
 
+Ficou depressiva depois que a mãe partiu com o [[Pacto Celestial]].
+
 No ano 13 da [[Primeira Era]], foi derrotada por [[Nathaliya Moonlight]], que havia voltado da morte, e levada por ela.
 
 Hoje está presa e enfraquecida em [[Blestemyr]], em uma cúpula criada por [[Hëllia]] e [[Sophie Hëllia]]. Por ser uma semideusa, Hëllia quer fazer testes nela, para ver se pode ser controlada.
