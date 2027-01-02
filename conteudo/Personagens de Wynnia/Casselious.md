@@ -14,7 +14,7 @@ Casselious é um humano que alcançou um poder absurdo e, com ele, a imortalidad
 
 Nasceu em [[Wynnia]], 200 anos antes do [[Pacto Celestial]], entre os [[Humanos]] que descendem dos primeiros criados por Schiëlla.
 
-Tem cabelo castanho e parece jovem, porque alcançou a imortalidade cedo. O retrato desta página é um desenho feito por sua filha [[Rebecca Midnight|Rebecca]].
+Tem cabelo castanho e parece jovem, porque alcançou a imortalidade cedo. O retrato desta página é um desenho feito por sua filha [[Rebecca Midnight|Rebecca]], quando adolescente.
 
 Com Schiëlla, teve duas filhas: [[Dollores Schiëlla|Dollores]], apelidada de Lolla, e [[Rebecca Midnight|Rebecca]], que é adotiva. Em homenagem a ele, a deusa deu o nome de [[Casselia]] à escola de magia que deixou para Wynnia.
 
