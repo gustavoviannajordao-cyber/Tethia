@@ -4,8 +4,9 @@ origem: montada
 retrato: Ryland.jpg
 ficha:
   Origem: '[[Wynnia]], de onde é renegado'
+  Pai: '[[Robert Fatewill]]'
   Aliados: '[[Jeremias]] e [[Sophie Hëllia]]'
 ---
-Ryland é um renegado de [[Wynnia]]. Ao lado do mercenário [[Jeremias]] e com a ajuda de [[Sophie Hëllia]], invadiu [[Paradai]] e derrubou o governo.
+Ryland é filho bastardo de [[Robert Fatewill]], Grão-Duque da casa [[Fatewill]], e um renegado de [[Wynnia]]. Ao lado do mercenário [[Jeremias]] e com a ajuda de [[Sophie Hëllia]], invadiu [[Paradai]] e derrubou o governo.
 
 Faz parte do time de Sophie na [[Disputa pela coroa de Blestemyr]].

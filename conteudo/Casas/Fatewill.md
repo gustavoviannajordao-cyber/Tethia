@@ -12,10 +12,11 @@ O atual líder é [[Richard Fatewill]], que vive no [[Alvorhant Keep]], em [[Fou
 
 Só os membros da família podem empunhar a [[Espada dourada ÊstratosFatewill|espada de Êstratos]], a menos que o chefe da casa a liberte dessa exclusividade.
 
-## Membros conhecidos
+## Membros e parentes conhecidos
 
 - [[Richard Fatewill]], líder da casa e Protetor da Primavera
 - [[Robert Fatewill]], Grão-Duque do Grão-Ducado dos Fatewill
+- [[Ryland]], filho bastardo de Robert
 - [[Rowan Fatewill]], pai de Richard, morto na [[Floresta do Fim]]
 - [[Margareth Fatewill]], nascida Firewood, esposa de Richard
 - [[Rosemary Fatewill]], sucessora escolhida por [[Zöh]]

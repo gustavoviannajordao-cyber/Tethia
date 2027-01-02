@@ -7,6 +7,7 @@ ficha:
   Governa: '[[Grão-Ducado dos Fatewill]]'
   Cavaleiro: Platina
   Irmão: '[[Richard Fatewill]]'
+  Filho: '[[Ryland]] (bastardo)'
   Magia: Relâmpago e água
 ---
 Entre os herdeiros da linhagem dos [[Fatewill]], está Robert, o Cavaleiro de Platina, Grão-Duque de seu povo e seguidor do legado deixado por [[Êstratos]]. Quando seu irmão dois anos mais velho, [[Richard Fatewill]], proclamou-se sucessor do Deus dos Cavaleiros e partiu para o palácio divino, coube a Robert assumir o [[Grão-Ducado dos Fatewill]] e carregar sobre os ombros o peso da terra e de sua gente. Seu título de Grão-Duque vale apenas para o grão-ducado: a região de [[Ignosi]] como um todo responde a Richard.
