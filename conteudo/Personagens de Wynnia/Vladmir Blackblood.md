@@ -1,6 +1,7 @@
 ---
 categoria: personagens
 origem: autor
+retrato: Vladmir Blackblood.jpg
 ficha:
   País: '[[Wynnia]]'
   Casa: '[[Blackblood]]'
