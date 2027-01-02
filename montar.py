@@ -291,7 +291,7 @@ class Montador:
         h = f'<p class="trilha"><a href="secao-{cap}.html">{A.CAPITULOS[cap]}</a></p><h1>{html.escape(n)}</h1><p class="tipo">{"Grupo" if n == "10 Magos Santos" else A.TIPO[p["categoria"]]}{", " + tempo if tempo else ""}</p>'
         h += f'<div class="{"duas" if ficha else "uma"}"><div class="coluna"><div class="texto">{p["html"]}</div>'
         if p['origem'] == 'montada':
-            h += '<p class="aviso">Reunido a partir de outros textos da wiki. O texto próprio ainda não foi escrito.</p>'
+            h += '<p class="aviso">Texto organizado a partir do que o autor contou e dos outros textos da wiki.</p>'
         cidades = [x for x in self.p if self.p[x]['categoria'] == 'cidades' and re.search(r'\[\[' + re.escape(n) + r'[\]|]', str(self.p[x]['ficha'].get('Região')))]
         if cidades:
             h += '<h2>Cidades e feudos</h2>' + self.lista(sorted(cidades, key=ordem))
