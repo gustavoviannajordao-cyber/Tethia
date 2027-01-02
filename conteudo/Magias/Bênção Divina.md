@@ -2,7 +2,7 @@
 categoria: magias
 origem: autor
 ---
-A Bênção Divina é um dom que um deus concede a um mortal ou a um povo inteiro. Ao contrário da maior parte da [[Magia]], não pode ser aprendida.
+A Bênção Divina é um dom que um deus concede a um mortal ou a um povo inteiro. Ao contrário da maior parte da [[Magia]], não pode ser aprendida. Se gasta [[Mana|mana]] ou não, depende do que ela faz.
 
 Cada deus abençoa à sua maneira. Entre as bênçãos conhecidas estão:
 
