@@ -12,7 +12,7 @@ Recupera-se descansando. Quem gasta toda a sua mana desmaia ou fica extremamente
 
 ## Treino
 
-Cada pessoa nasce com uma quantidade de mana, mas o treino pode aumentá-la muito. Também é possível treinar para que as próprias magias gastem menos mana ao longo do tempo.
+Cada pessoa nasce com uma quantidade de mana, mas o treino pode aumentá-la muito. [[Dollores Schiëlla|Lolla]], por ser semideusa, já nasceu com muito mais. Também é possível treinar para que as próprias magias gastem menos mana ao longo do tempo.
 
 ## Awakening e Bênção Divina
 
