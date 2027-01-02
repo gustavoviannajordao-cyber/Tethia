@@ -1,6 +1,7 @@
 ---
 categoria: personagens
 origem: autor
+retrato: Casselious.jpg
 ficha:
   Nasceu em: '[[Wynnia]], 200 anos antes do [[Pacto Celestial]]'
   Raça: '[[Humanos|Humano]]'
