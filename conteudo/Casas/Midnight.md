@@ -9,7 +9,7 @@ ficha:
 ---
 A casa Midnight é uma casa de [[Wynnia]], liderada por [[Rebecca Midnight]], filha adotiva da deusa [[Schiëlla]] e um dos [[10 Magos Santos]]. Foi a própria Rebecca quem a criou, como uma casa de apoio a [[Dollores Schiëlla|Lolla]] e a Schiëlla, embora seja uma casa própria.
 
-É uma casa de investigação, que age muito à noite, e ninguém sabe ao certo qual será seu próximo passo. Ficou do lado dos [[Blackblood]] para investigá-los.
+É uma casa de investigação, que age muito à noite, e ninguém sabe ao certo qual será seu próximo passo. Ficou do lado dos [[Blackblood]] para investigá-los, o que ficou claro no final da [[Guerra Civil de Wynnia]].
 
 Seu símbolo, um corvo com a lua atrás, vem desse jeito de agir.
 
