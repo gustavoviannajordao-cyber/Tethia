@@ -3,6 +3,7 @@ categoria: personagens
 origem: autor
 aliases:
 - Lolla
+retrato: Dollores Schiëlla.jpg
 ficha:
   Apelido: Lolla
   Natureza: Semideusa
